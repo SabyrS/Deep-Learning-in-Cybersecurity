@@ -5,7 +5,7 @@ Course repository for **Deep Learning in Cybersecurity**.
 ## Team
 
 - **Sabyr** ([@SabyrS](https://github.com/SabyrS))
-- **Ernar**
+- **Ernar** ([@yernarimkhnv](https://github.com/yernarimkhnv))
 
 ## Project Track
 
