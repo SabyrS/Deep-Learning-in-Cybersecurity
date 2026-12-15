@@ -48,15 +48,18 @@ done
 * The test set is read in exactly one cell (notebook 03, section 5.2).
 
 ## Hardware and run time
-Fill in after your own run:
+Each notebook was run by the team member who wrote it, on their own computer (CPU only, no GPU).
+Times are wall-clock for a full top-to-bottom run on the full data (`SAMPLE_FRAC=1.0`).
 
-| | value |
-|---|---|
-| CPU / RAM | `<e.g. Intel i5-1135G7, 4 cores / 16 GB>` |
-| OS | `<...>` |
-| Notebook 01 | `<... min>` |
-| Notebook 02 | `<... min>` |
-| Notebook 03 | `<... min>` |
+| | Sabyr's PC | Ernar's PC |
+|---|---|---|
+| CPU | AMD Ryzen 7 260, 8 cores / 16 threads | `<...>` |
+| RAM | 16 GB | `<...>` |
+| OS | Windows 11 Pro, Python 3.12.10 | `<...>` |
+| Notebook 01 (Tasks 1–2) | 1 min 12 s | — |
+| Notebook 02 (Tasks 3–4) | — | `<... min>` |
+| Notebook 03 (Task 5) | — | `<... min>` |
+| Notebook 04 (Task 6) | `<... min>` | — |
 
 ## Files
 * `common.py` — paths, seeds, data loading, label repair, row hashing, metrics, threshold rule.
