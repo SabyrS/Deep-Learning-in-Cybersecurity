@@ -53,8 +53,8 @@ Times are wall-clock for a full top-to-bottom run on the full data (`SAMPLE_FRAC
 
 | | Sabyr's PC | Ernar's PC |
 |---|---|---|
-| CPU | AMD Ryzen 7 260, 8 cores / 16 threads | `<...>` |
-| RAM | 16 GB | `<...>` |
+| CPU | AMD Ryzen 7 260, 8 cores / 16 threads | Intel Core i7-8550U, 4 cores / 8 threads |
+| RAM | 16 GB | 8 GB |
 | OS | Windows 11 Pro, Python 3.12.10 | `<...>` |
 | Notebook 01 (Tasks 1–2) | 1 min 12 s | - |
 | Notebook 02 (Tasks 3–4) | - | `<... min>` |
