@@ -1,4 +1,4 @@
-# DLC Assignment 1 — Leakage-free data preparation and MLP-based intrusion detection
+# DLC Assignment 1 - Leakage-free data preparation and MLP-based intrusion detection
 
 Team: Sabyr Sayasatov ([@SabyrS](https://github.com/SabyrS)), Ernar ([@yernarimkhnv](https://github.com/yernarimkhnv))  
 Repository: https://github.com/SabyrS/Deep-Learning-in-Cybersecurity (folder `assignment-1/`)  
@@ -56,11 +56,11 @@ Times are wall-clock for a full top-to-bottom run on the full data (`SAMPLE_FRAC
 | CPU | AMD Ryzen 7 260, 8 cores / 16 threads | `<...>` |
 | RAM | 16 GB | `<...>` |
 | OS | Windows 11 Pro, Python 3.12.10 | `<...>` |
-| Notebook 01 (Tasks 1–2) | 1 min 12 s | — |
-| Notebook 02 (Tasks 3–4) | — | `<... min>` |
-| Notebook 03 (Task 5) | — | `<... min>` |
-| Notebook 04 (Task 6) | `<... min>` | — |
+| Notebook 01 (Tasks 1–2) | 1 min 12 s | - |
+| Notebook 02 (Tasks 3–4) | - | `<... min>` |
+| Notebook 03 (Task 5) | - | `<... min>` |
+| Notebook 04 (Task 6) | `<... min>` | - |
 
 ## Files
-* `common.py` — paths, seeds, data loading, label repair, row hashing, metrics, threshold rule.
-* `outputs/` — tables, figures and the split manifest used in the report.
+* `common.py` - paths, seeds, data loading, label repair, row hashing, metrics, threshold rule.
+* `outputs/` - tables, figures and the split manifest used in the report.
