@@ -5,7 +5,7 @@ Conflicting feature vectors,719,7144 rows have no single true label; drop them (
 NaN cells,1358,In ['Flow Bytes/s']; impute with a median fitted on train.
 Infinity cells,4376,"In ['Flow Bytes/s', 'Flow Packets/s']; division by ~0 duration; treat as missing."
 Negative values (cells),2446321,In 13 columns that cannot be negative; -1 in Init_Win_* is a 'not seen' sentinel.
-Constant columns,8,Carry no information; removed by VarianceThreshold fitted on train.
+Constant columns,8,Carry no information; removed by DropConstant (= VarianceThreshold(0)) fitted on train.
 Columns identical to another,7,"Redundant copies (incl. Fwd Header Length.1); keep one per group, drop before dedup."
 Labels with broken characters,3,Web attack labels mis-encoded; repair the strings.
 Destination Port as a feature,53805,Unique ports; attacks target fixed ports in this testbed -> shortcut risk; drop.

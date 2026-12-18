@@ -1,0 +1,4 @@
+,rows,removed
+before dedup,2830743,0
+after exact dedup,2199782,630961
+after dropping conflicts,2199160,622

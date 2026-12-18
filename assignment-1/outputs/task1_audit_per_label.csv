@@ -1,0 +1,17 @@
+,rows,exact dup rows,conflict rows,rows with NaN,rows with Inf,rows with negative
+BENIGN,2273097,199417,766,409,1777,1321662
+DoS Hulk,231073,58224,5317,949,949,67219
+PortScan,158930,68111,1053,0,126,64
+DDoS,128027,11,6,0,2,46547
+DoS GoldenEye,10293,11,0,0,0,2584
+FTP-Patator,7938,2005,0,0,3,1498
+SSH-Patator,5897,2678,0,0,0,14
+DoS slowloris,5796,422,2,0,0,1642
+DoS Slowhttptest,5499,271,0,0,0,3172
+Bot,1966,13,0,0,10,0
+Web Attack - Brute Force,1507,37,0,0,0,0
+Web Attack - XSS,652,0,0,0,0,17
+Infiltration,36,0,0,0,0,4
+Web Attack - Sql Injection,21,0,0,0,0,0
+Heartbleed,11,0,0,0,0,4
+Total,2830743,331200,7144,1358,2867,1444427
