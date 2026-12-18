@@ -32,7 +32,7 @@ Run the notebooks top to bottom, in this order (each one reads what the previous
 | 1 | `01_audit_and_splits.ipynb` | 1, 2 | `outputs/audit_table.csv`, `outputs/split_manifest.csv.gz`, `outputs/split_info.json`, `data/processed/*` |
 | 2 | `02_baselines_and_mlp.ipynb` | 3, 4 | models, `outputs/search_*.csv`, `outputs/mlp_seeds.csv`, `outputs/train_info.json` |
 | 3 | `03_evaluation.ipynb` | 5 | `outputs/table_*.csv`, `outputs/test_results_per_model.csv`, figures |
-| 4 | `04_leakage_experiment.ipynb` | 6 | `outputs/table_naive_vs_clean.csv` |
+| 4 | `04_leakage_experiment.ipynb` | 6 | `outputs/table_naive_vs_clean.csv`, `outputs/table_naive_by_copy.csv` |
 
 Headless run:
 ```bash
@@ -61,7 +61,7 @@ Times are wall-clock for a full top-to-bottom run on the full data (`SAMPLE_FRAC
 | Notebook 01 (Tasks 1–2) | 1 min 12 s |
 | Notebook 02 (Tasks 3–4) | 24 min 00 s (of which MLP: 3 seeds × 6.5 ± 0.7 min) |
 | Notebook 03 (Task 5) | 19 s |
-| Notebook 04 (Task 6) | `<... min>` |
+| Notebook 04 (Task 6) | 6 min 49 s (of which naive MLP: 5.6 min) |
 
 ## Files
 * `common.py` - paths, seeds, data loading, label repair, row hashing, metrics, threshold rule.
