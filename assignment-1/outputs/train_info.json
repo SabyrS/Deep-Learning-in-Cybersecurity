@@ -1,0 +1,45 @@
+{
+  "timings": {
+    "LogReg": {
+      "train_s": 87.86999917030334,
+      "infer_s_per_10k": 0.0018249999993713573,
+      "val_pr_auc": 0.9780340396611895
+    },
+    "HGB": {
+      "train_s": 37.46866846084595,
+      "infer_s_per_10k": 0.045637200004421175,
+      "val_pr_auc": 0.977643031154437
+    },
+    "MLP": {
+      "train_s": 388.4809459050496,
+      "train_s_std": 44.88195428930852,
+      "train_s_total_all_seeds": 1165.442837715149,
+      "infer_s_per_10k": 0.006623633336857893,
+      "val_pr_auc": 0.9997243149952287,
+      "n_params": 49665
+    }
+  },
+  "mlp_cfg": {
+    "hidden": [
+      256,
+      128
+    ],
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 2048,
+    "max_epochs": 30,
+    "patience": 5
+  },
+  "pos_weight": 5.541642189025879,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "tune_subsample": 300000,
+  "hardware": {
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "torch_threads": 8
+  }
+}

@@ -48,18 +48,20 @@ done
 * The test set is read in exactly one cell (notebook 03, section 5.2).
 
 ## Hardware and run time
-Each notebook was run by the team member who wrote it, on their own computer (CPU only, no GPU).
+All committed notebook outputs come from one computer, Sabyr's PC (CPU only, no GPU).
+Notebooks 02 and 03 were written by Ernar. His laptop (Intel Core i7-8550U, 4 cores / 8 threads, 8 GB RAM)
+was too slow to finish the three MLP seeds, so, as agreed in the team, the final run of 02 and 03 was done on Sabyr's PC.
 Times are wall-clock for a full top-to-bottom run on the full data (`SAMPLE_FRAC=1.0`).
 
-| | Sabyr's PC | Ernar's PC |
-|---|---|---|
-| CPU | AMD Ryzen 7 260, 8 cores / 16 threads | Intel Core i7-8550U, 4 cores / 8 threads |
-| RAM | 16 GB | 8 GB |
-| OS | Windows 11 Pro, Python 3.12.10 | `<...>` |
-| Notebook 01 (Tasks 1–2) | 1 min 12 s | - |
-| Notebook 02 (Tasks 3–4) | - | `<... min>` |
-| Notebook 03 (Task 5) | - | `<... min>` |
-| Notebook 04 (Task 6) | `<... min>` | - |
+| | Sabyr's PC |
+|---|---|
+| CPU | AMD Ryzen 7 260, 8 cores / 16 threads (torch uses 8 threads) |
+| RAM | 16 GB |
+| OS | Windows 11 Pro, Python 3.12.10, torch 2.15.0+cpu |
+| Notebook 01 (Tasks 1–2) | 1 min 12 s |
+| Notebook 02 (Tasks 3–4) | 24 min 00 s (of which MLP: 3 seeds × 6.5 ± 0.7 min) |
+| Notebook 03 (Task 5) | 19 s |
+| Notebook 04 (Task 6) | `<... min>` |
 
 ## Files
 * `common.py` - paths, seeds, data loading, label repair, row hashing, metrics, threshold rule.

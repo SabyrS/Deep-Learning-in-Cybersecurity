@@ -1,0 +1,16 @@
+Label,total,detected,recall,detected / total,note
+BENIGN,279447,234,,234 / 279447,row shows false positives / benign flows
+DoS Hulk,25903,25744,0.9938617148592828,25744 / 25903,
+DDoS,19202,19197,0.999739610457244,19197 / 19202,
+DoS GoldenEye,1542,1540,0.9987029831387808,1540 / 1542,
+FTP-Patator,890,879,0.9876404494382023,879 / 890,
+DoS slowloris,806,800,0.9925558312655087,800 / 806,
+DoS Slowhttptest,784,779,0.9936224489795918,779 / 784,
+SSH-Patator,483,446,0.9233954451345756,446 / 483,
+PortScan,278,274,0.9856115107913669,274 / 278,
+Web Attack - Brute Force,220,197,0.8954545454545455,197 / 220,
+Bot,210,113,0.5380952380952381,113 / 210,
+Web Attack - XSS,98,90,0.9183673469387755,90 / 98,
+Infiltration,6,4,0.6666666666666666,4 / 6,"too few examples, count only"
+Web Attack - Sql Injection,3,1,0.3333333333333333,1 / 3,"too few examples, count only"
+Heartbleed,2,2,1.0,2 / 2,"too few examples, count only"
