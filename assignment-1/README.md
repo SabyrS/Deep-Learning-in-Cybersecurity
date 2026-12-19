@@ -1,6 +1,6 @@
 # DLC Assignment 1 - Leakage-free data preparation and MLP-based intrusion detection
 
-Team: Sabyr Sayasatov ([@SabyrS](https://github.com/SabyrS)), Ernar ([@yernarimkhnv](https://github.com/yernarimkhnv))  
+Team: Sabyr Sayasatov ([@SabyrS](https://github.com/SabyrS)), Yernar ([@yernarimkhnv](https://github.com/yernarimkhnv))  
 Repository: https://github.com/SabyrS/Deep-Learning-in-Cybersecurity (folder `assignment-1/`)  
 
 ## Data
@@ -49,7 +49,7 @@ done
 
 ## Hardware and run time
 All committed notebook outputs come from one computer, Sabyr's PC (CPU only, no GPU).
-Notebooks 02 and 03 were written by Ernar. His laptop (Intel Core i7-8550U, 4 cores / 8 threads, 8 GB RAM)
+Notebooks 02 and 03 were written by Yernar. His laptop (Intel Core i7-8550U, 4 cores / 8 threads, 8 GB RAM)
 was too slow to finish the three MLP seeds, so, as agreed in the team, the final run of 02 and 03 was done on Sabyr's PC.
 Times are wall-clock for a full top-to-bottom run on the full data (`SAMPLE_FRAC=1.0`).
 

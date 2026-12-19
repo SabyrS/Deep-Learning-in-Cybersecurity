@@ -5,7 +5,7 @@ Course repository for **Deep Learning in Cybersecurity**.
 ## Team
 
 - **Sabyr** ([@SabyrS](https://github.com/SabyrS))
-- **Ernar** ([@yernarimkhnv](https://github.com/yernarimkhnv))
+- **Yernar** ([@yernarimkhnv](https://github.com/yernarimkhnv))
 
 ## Project Track
 
@@ -18,4 +18,4 @@ Course repository for **Deep Learning in Cybersecurity**.
 > Each team member owns their part and defends independently, backed by Git history and this contribution statement.
 
 - **Sabyr:** *TBD*
-- **Ernar:** *TBD*
+- **Yernar:** *TBD*
