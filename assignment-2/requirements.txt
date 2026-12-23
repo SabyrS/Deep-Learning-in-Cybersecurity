@@ -1,0 +1,10 @@
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+pyarrow==19.0.1
+joblib==1.6.0
+torch==2.15.0
+jupyterlab==4.7.0
+nbconvert==7.18.0
+ipykernel==7.4.0
