@@ -1,0 +1,8 @@
+,legitimate,phishing
+starts with https://,1.0,0.48735449997523406
+contains www.,1.0,0.41454257268809747
+has a path or trailing /,0.0,0.5986230125315766
+contains a digit,0.026399703374119392,0.47554608945465354
+starts with https://www. and has no path,1.0,0.00621130318490267
+"URL length, 50% quantile",27.0,34.0
+"URL length, 95% quantile",36.0,99.0

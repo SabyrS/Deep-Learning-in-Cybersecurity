@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled,norm.TF-IDF
+https://www.kaspi-secure-login.com,phishing,shortcut: https + www + no path,0.013829088,0,YES,0.9842247525979078
+https://www.paypa1-account-verify.com,phishing,look-alike characters (1 for l) + shortcut,0.038048964,0,YES,0.975999783625021
+https://www.microsoft.com.account-check.net,phishing,brand name in a subdomain + shortcut,0.009817634,0,YES,0.8973250436002386
+https://www.аpple-id-support.com,phishing,look-alike characters (Cyrillic a) + shortcut,0.025202297,0,YES,0.9471523282165285
+https://www.halyk-support-center.com/login/verify,phishing,login path on an https + www host,0.9999987,1,no,0.9999944142406195
+https://www.almaty-city-library.com/catalog/books/history,legitimate,long path,0.9999994,1,YES,0.8185683604662802
+http://www.green-valley-school.org,legitimate,plain http scheme,0.99999774,1,YES,0.054033650678336397
+https://docs.steppe-analytics.com/getting-started,legitimate,subdomain without www + path,1.0,1,YES,0.9980438571777323
+https://shop.nomad-outdoor.com/,legitimate,subdomain without www + trailing slash,1.0,1,YES,0.35238407140808775
+https://blog.tengri-travel.com/2026/06/ten-places-to-visit-in-burabay,legitimate,long path with digits,1.0,1,YES,0.8794534075829761

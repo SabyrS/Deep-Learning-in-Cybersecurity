@@ -1,0 +1,11 @@
+error,URL,score
+missed phishing,https://www.lavozdeloscentauros.com,0.0012072565
+missed phishing,https://www.camera-access.com,0.0022679425
+missed phishing,https://www.supportcopyrght-ig.net,0.008083803
+missed phishing,https://www.labanquepostal.co,0.0073896693
+missed phishing,https://www.findmyphone.com-log-in.site,0.1616428
+false alarm,https://www.top500.de,0.20984925
+false alarm,https://www.evangelium365.hu,0.31978282
+false alarm,https://www.cns11643.gov.tw,0.3506604
+false alarm,https://www.blink182.com,0.21631318
+false alarm,https://www.3331.jp,0.31663963

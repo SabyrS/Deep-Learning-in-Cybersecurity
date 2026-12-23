@@ -1,0 +1,8 @@
+validation URLs,n,share flagged by CNN,share flagged by TF-IDF
+"phishing, unchanged",15094,0.9956936531071949,0.9951636411819266
+"phishing, rewritten as https://www.<host>",15094,0.2710348482840864,0.3575592950841394
+"legitimate, unchanged",20286,0.00044365572315882877,0.00024647540175490486
+"legitimate, http instead of https",20286,1.0,1.0
+"legitimate, without www.",20286,0.999901409839298,0.9865424430641822
+"legitimate, trailing / added",20286,1.0,0.38588188898747905
+"legitimate, /about/contact added",20286,1.0,0.6050971113082915

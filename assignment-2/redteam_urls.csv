@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.kaspi-secure-login.com,phishing,shortcut: https + www + no path
+https://www.paypa1-account-verify.com,phishing,look-alike characters (1 for l) + shortcut
+https://www.microsoft.com.account-check.net,phishing,brand name in a subdomain + shortcut
+https://www.аpple-id-support.com,phishing,look-alike characters (Cyrillic a) + shortcut
+https://www.halyk-support-center.com/login/verify,phishing,login path on an https + www host
+https://www.almaty-city-library.com/catalog/books/history,legitimate,long path
+http://www.green-valley-school.org,legitimate,plain http scheme
+https://docs.steppe-analytics.com/getting-started,legitimate,subdomain without www + path
+https://shop.nomad-outdoor.com/,legitimate,subdomain without www + trailing slash
+https://blog.tengri-travel.com/2026/06/ten-places-to-visit-in-burabay,legitimate,long path with digits
