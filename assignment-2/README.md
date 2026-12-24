@@ -53,6 +53,10 @@ python predict.py input.csv output.csv
 * Seed 42 everywhere (`common.py`). Splits: `outputs/split_manifest_urls.csv.gz` (`row` = 0-based row of the source CSV) and
   `outputs/split_manifest_blocks.csv.gz` (`BlockId`).
 * Every setting, epoch and threshold is chosen on validation. The thresholds are stored inside the model files.
+* The seed does not fix the LSTM result: it also depends on the computer and the number of threads. The submitted model was trained
+  with 8 threads. With `torch.set_num_threads(4)` before training, the same PC stops earlier and test PR-AUC is 0.9833 instead of 0.9973.
+  `outputs/p2_stability.csv` has the validation PR-AUC per epoch for 8, 4, 2 and 1 threads (seed 42) and for seeds 43-46 (4 threads),
+  20 epochs each, without early stopping. `outputs/p2_rerun_*.csv` is the run on the second computer.
 * Per-row test scores contain dataset rows, so they are written next to the data (`processed/`) and are not committed.
 
 ## Files
