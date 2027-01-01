@@ -1,0 +1,6 @@
+step,rows removed,rows left,normal,anomaly
+0. raw blocks,0,575061,558223,16838
+1. drop duplicate BlockId,0,575061,558223,16838
+2. drop missing or empty,0,575061,558223,16838
+3. drop sequences with two labels,46,575015,558201,16814
+4. drop exact duplicate sequences,556652,18363,14249,4114

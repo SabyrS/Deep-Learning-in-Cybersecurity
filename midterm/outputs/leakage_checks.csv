@@ -1,0 +1,4 @@
+pair,shared BlockId,exact duplicates,near-duplicates,near-dup share
+train / val,0,0,338,0.08280254777070063
+train / test,0,0,1422,0.6408292023433979
+val / test,0,0,1108,0.4993240198287517

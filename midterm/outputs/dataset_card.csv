@@ -1,0 +1,13 @@
+source,"Loghub HDFS_v1, zenodo.org/records/8196385 (Xu et al. 2009; Zhu et al. 2023)"
+licence,CC BY 4.0 on Zenodo; free for research (Loghub)
+rows,"575,061 blocks, made of 11,175,629 log lines"
+normal,"558,223 (97.07%)"
+anomaly,"16,838 (2.93%)"
+input format,"sequence of event IDs per block, 29 event types"
+events per block,"median 19, 95% 28, max 298"
+time period,2008-11-09 20:35:18 to 2008-11-11 11:16:28
+missing values,0
+empty sequences,0
+duplicate BlockId,0
+distinct sequences,"18,373 (3.2% of rows)"
+distinct count vectors,589
